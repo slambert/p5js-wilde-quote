@@ -3,7 +3,7 @@ let quoteBody =
   "It is with the future that we have to deal. For the past is what man should not have been. The present is what man ought not to be. The future is what artists are. - Oscar Wilde";
 
 function setup() {
-  createCanvas(600, 400);
+  createCanvas(1200, 800);
   noStroke();
 }
 
